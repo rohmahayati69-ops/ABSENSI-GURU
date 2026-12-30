@@ -6,7 +6,7 @@ const APP_CONFIG = {
   // Tempelkan URL Web App Google Apps Script Anda di sini setelah Deploy.
   // Jika dibiarkan kosong (""), aplikasi otomatis berjalan dalam MODE DEMO (LocalStorage)
   // sehingga Anda bisa langsung mencoba semua fitur di browser.
-  GAS_URL: "https://script.google.com/macros/s/AKfycbzw6p7vx7WD7-fq2JeJpVceOWHGUDQstszSpim-VNUWM4D8HGtgm9wSuH2E55HVkF47/exec",
+  GAS_URL: "https://script.google.com/macros/s/AKfycbyKB2EPQLzoejaCmS21W4AxoZvx5H0GFwI3-kQmV-xe12Dhmr56mpk5bh89LkDf2T5i/exec",
 
   // Identitas Sekolah
   SCHOOL_NAME: "SMP Islam Nurussalam Al-Khoir",
